@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-wheels-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-wheels-64)** (donación opcional)
 
 **Scitizia Wheels 64** (Scitizia: rodas e pneus 64 bits) es una colección gratuita de **llantas y neumáticos low poly**, con el aspecto retro de las consolas de 64 bits, para juegos de carreras: 39 llantas de 8 marcas inventadas (de 13 a 18 pulgadas), 36 neumáticos en 9 tipos, del slick al clavo largo para hielo, y 39 conjuntos montados de llanta y neumático, cada uno con su versión del lado derecho. Son las mismas del juego Kaltror Rally.
 
